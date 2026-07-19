@@ -1,0 +1,72 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "beautyforms/field-email",
+  "version": "1.0.0",
+  "title": "Email Field",
+  "category": "beautyforms",
+  "icon": "email",
+  "description": "An email address field with validation.",
+  "ancestor": [
+    "beautyforms/form"
+  ],
+  "keywords": [
+    "input",
+    "email",
+    "field"
+  ],
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": "Email"
+    },
+    "fieldName": {
+      "type": "string",
+      "default": ""
+    },
+    "placeholder": {
+      "type": "string",
+      "default": ""
+    },
+    "helpText": {
+      "type": "string",
+      "default": ""
+    },
+    "required": {
+      "type": "boolean",
+      "default": false
+    },
+    "defaultValue": {
+      "type": "string",
+      "default": ""
+    },
+    "width": {
+      "type": "string",
+      "default": "100"
+    }
+  },
+  "supports": {
+    "html": false,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    },
+    "color": {
+      "text": true,
+      "background": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    }
+  },
+  "textdomain": "beautyforms-form-builder",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

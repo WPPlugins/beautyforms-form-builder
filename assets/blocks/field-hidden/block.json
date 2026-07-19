@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "beautyforms/field-hidden",
+  "version": "1.0.0",
+  "title": "Hidden Field",
+  "category": "beautyforms",
+  "icon": "hidden",
+  "description": "A hidden field carrying a preset value.",
+  "ancestor": [
+    "beautyforms/form"
+  ],
+  "keywords": [
+    "hidden",
+    "field"
+  ],
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": "Hidden"
+    },
+    "fieldName": {
+      "type": "string",
+      "default": ""
+    },
+    "defaultValue": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "textdomain": "beautyforms-form-builder",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

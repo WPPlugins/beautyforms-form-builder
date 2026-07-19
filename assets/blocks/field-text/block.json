@@ -1,0 +1,72 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "beautyforms/field-text",
+  "version": "1.0.0",
+  "title": "Text Field",
+  "category": "beautyforms",
+  "icon": "edit",
+  "description": "A single-line text field.",
+  "ancestor": [
+    "beautyforms/form"
+  ],
+  "keywords": [
+    "input",
+    "text",
+    "field"
+  ],
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": "Text"
+    },
+    "fieldName": {
+      "type": "string",
+      "default": ""
+    },
+    "placeholder": {
+      "type": "string",
+      "default": ""
+    },
+    "helpText": {
+      "type": "string",
+      "default": ""
+    },
+    "required": {
+      "type": "boolean",
+      "default": false
+    },
+    "defaultValue": {
+      "type": "string",
+      "default": ""
+    },
+    "width": {
+      "type": "string",
+      "default": "100"
+    }
+  },
+  "supports": {
+    "html": false,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    },
+    "color": {
+      "text": true,
+      "background": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    }
+  },
+  "textdomain": "beautyforms-form-builder",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

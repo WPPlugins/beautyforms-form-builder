@@ -1,0 +1,102 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "beautyforms/form",
+  "version": "1.0.0",
+  "title": "Form",
+  "category": "beautyforms",
+  "icon": "feedback",
+  "description": "A form built from field blocks. Add fields inside, then set recipients and success behavior.",
+  "keywords": [
+    "form",
+    "contact",
+    "field",
+    "input",
+    "submission"
+  ],
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true,
+      "blockGap": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    },
+    "shadow": true,
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "__experimentalFontFamily": true
+    }
+  },
+  "attributes": {
+    "formId": {
+      "type": "string",
+      "default": ""
+    },
+    "recipients": {
+      "type": "string",
+      "default": ""
+    },
+    "subject": {
+      "type": "string",
+      "default": ""
+    },
+    "fromName": {
+      "type": "string",
+      "default": ""
+    },
+    "fromEmail": {
+      "type": "string",
+      "default": ""
+    },
+    "successAction": {
+      "type": "string",
+      "default": "message"
+    },
+    "successMessage": {
+      "type": "string",
+      "default": ""
+    },
+    "redirectUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "honeypot": {
+      "type": "boolean",
+      "default": true
+    },
+    "timeTrap": {
+      "type": "boolean",
+      "default": true
+    },
+    "storeSubmissions": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "textdomain": "beautyforms-form-builder",
+  "editorScript": [
+    "beautyforms-config",
+    "file:./index.js"
+  ],
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "beautyforms/field-submit",
+  "version": "1.0.0",
+  "title": "Submit Button",
+  "category": "beautyforms",
+  "icon": "button",
+  "description": "The button that submits the form.",
+  "ancestor": [
+    "beautyforms/form"
+  ],
+  "keywords": [
+    "submit",
+    "button",
+    "send"
+  ],
+  "attributes": {
+    "buttonText": {
+      "type": "string",
+      "default": "Submit"
+    },
+    "width": {
+      "type": "string",
+      "default": "100"
+    }
+  },
+  "supports": {
+    "html": false,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "__experimentalFontFamily": true
+    },
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    }
+  },
+  "textdomain": "beautyforms-form-builder",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,131 @@
+# Copyright (C) 2026 BeautifulPlugins
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BeautyForms Form Builder 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/beautyforms-form-builder\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-07-19T22:10:07+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: beautyforms-form-builder\n"
+
+#. Plugin Name of the plugin
+#: beautyforms-form-builder.php
+msgid "BeautyForms Form Builder"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: beautyforms-form-builder.php
+msgid "https://beautifulplugins.com/beautyforms-form-builder/"
+msgstr ""
+
+#. Description of the plugin
+#: beautyforms-form-builder.php
+msgid "A block-editor form builder. Compose forms from native field blocks and collect submissions as a custom post type."
+msgstr ""
+
+#. Author of the plugin
+#: beautyforms-form-builder.php
+msgid "BeautifulPlugins"
+msgstr ""
+
+#. Author URI of the plugin
+#: beautyforms-form-builder.php
+msgid "https://beautifulplugins.com"
+msgstr ""
+
+#: assets/blocks/form/render.php:54
+#: src/blocks/form/render.php:54
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/Blocks/RegisterBlocks.php:44
+msgid "BeautyForms"
+msgstr ""
+
+#: includes/Blocks/Renderer.php:485
+msgid "Submit"
+msgstr ""
+
+#: includes/Rest/SubmitController.php:108
+msgid "Your session has expired. Please reload the page and try again."
+msgstr ""
+
+#: includes/Rest/SubmitController.php:118
+msgid "This form could not be found."
+msgstr ""
+
+#: includes/Rest/SubmitController.php:139
+msgid "Please correct the highlighted fields."
+msgstr ""
+
+#: includes/Rest/SubmitController.php:249
+msgid "Thanks! Your submission has been received."
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/Submissions/Emailer.php:41
+#, php-format
+msgid "New form submission on %s"
+msgstr ""
+
+#. translators: %s: permalink of the page the form was submitted from.
+#: includes/Submissions/Emailer.php:124
+#, php-format
+msgid "Submitted from: %s"
+msgstr ""
+
+#: includes/Submissions/Entries.php:65
+msgid "Form Entries"
+msgstr ""
+
+#: includes/Submissions/Entries.php:66
+msgid "Form Entry"
+msgstr ""
+
+#. translators: %s: submission date.
+#: includes/Submissions/Entries.php:101
+#, php-format
+msgid "Entry — %s"
+msgstr ""
+
+#: includes/Submissions/Schema.php:332
+msgid "This field is required."
+msgstr ""
+
+#: includes/Submissions/Schema.php:341
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/Submissions/Schema.php:358
+msgid "Please enter a valid number."
+msgstr ""
+
+#: includes/Submissions/Schema.php:362
+msgid "The value is too small."
+msgstr ""
+
+#: includes/Submissions/Schema.php:365
+msgid "The value is too large."
+msgstr ""
+
+#: includes/Submissions/Schema.php:375
+msgid "Please enter a valid date."
+msgstr ""
+
+#: includes/Submissions/Schema.php:387
+msgid "Please choose one of the available options."
+msgstr ""
+
+#: includes/Submissions/Schema.php:413
+msgid "Yes"
+msgstr ""
+
+#: includes/Submissions/Schema.php:413
+msgid "No"
+msgstr ""
