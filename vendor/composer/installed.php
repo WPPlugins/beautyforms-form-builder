@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'beautifulplugins/beautyforms-form-builder',
-        'pretty_version' => 'v1.0.3',
-        'version' => '1.0.3.0',
-        'reference' => '5f0bca8bb4618ffcc95a893f84396aaaa580e215',
+        'pretty_version' => 'v1.0.4',
+        'version' => '1.0.4.0',
+        'reference' => '8b6dd708897ed89daf817be5172a500ebece0448',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'beautifulplugins/beautyforms-form-builder' => array(
-            'pretty_version' => 'v1.0.3',
-            'version' => '1.0.3.0',
-            'reference' => '5f0bca8bb4618ffcc95a893f84396aaaa580e215',
+            'pretty_version' => 'v1.0.4',
+            'version' => '1.0.4.0',
+            'reference' => '8b6dd708897ed89daf817be5172a500ebece0448',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
