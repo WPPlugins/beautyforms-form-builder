@@ -1,10 +1,10 @@
 === BeautyForms Form Builder ===
-Contributors: beautifulplugins
+Contributors: beautifulplugins, kawsarahmedr
 Tags: forms, form builder, block editor, gutenberg, contact form
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,8 @@ A form is a normal block, so use a core synced pattern to reuse it anywhere.
 Yes. Register a block in the `beautyforms` category and append it to the allowlist with the `beautyforms_field_blocks` filter.
 
 == Changelog ==
+= 1.0.6 =
+* Fix: Ensure the honeypot field is always hidden.
 
 = 1.0.1 =
 * Compatibility: Check compatibility with WordPress 7.1.
