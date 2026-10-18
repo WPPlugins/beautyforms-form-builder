@@ -3,7 +3,7 @@
  * Plugin Name:       BeautyForms Form Builder
  * Plugin URI:        https://beautifulplugins.com/beautyforms-form-builder/
  * Description:       A block-editor form builder. Compose forms from native field blocks and collect submissions as a custom post type.
- * Version:           1.0.6
+ * Version:           1.0.7
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Tested up to:      7.1
@@ -41,7 +41,7 @@ require_once __DIR__ . '/vendor/autoload.php';
  * @return Plugin The plugin instance.
  */
 function beautyforms() {
-	return Plugin::create( __FILE__, '1.0.6' );
+	return Plugin::create( __FILE__, '1.0.7' );
 }
 
 // Initialize the plugin.
