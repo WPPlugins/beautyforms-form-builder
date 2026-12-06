@@ -1,7 +1,7 @@
 {
   "name": "beautifulplugins/beautyforms-form-builder",
   "description": "A block-editor form builder. Compose forms from native field blocks and collect submissions as a custom post type.",
-  "homepage": "https://beautifulplugins.com/beautyforms-form-builder/",
+  "homepage": "https://beautifulplugins.com/",
   "type": "wordpress-plugin",
   "license": "GPL-2.0-or-later",
   "prefer-stable": true,
